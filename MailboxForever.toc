@@ -3,6 +3,7 @@
 ## Notes: Sorts your bag materials into categories and mails them to the right profession character in one click.
 ## Author: Sajuukan
 ## Version: 3.2.10
+## X-Curse-Project-ID: 1840029
 ## IconTexture: Interface\AddOns\MailboxForever\Media\Icon
 ## X-Category: Mail
 ## X-Credits: Developed with the help of Copilot and Claude AI.
