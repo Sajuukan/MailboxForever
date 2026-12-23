@@ -1,0 +1,34 @@
+## Interface: 16001
+## Title: Mailbox Forever
+## Notes: Sorts your bag materials into categories and mails them to the right profession character in one click.
+## Author: Sajuukan
+## Version: 3.2.10
+## IconTexture: Interface\AddOns\MailboxForever\Media\Icon
+## X-Category: Mail
+## X-Credits: Developed with the help of Copilot and Claude AI.
+## SavedVariables: MailboxForeverDB
+## Dependencies: ForeverCategories
+## OptionalDeps: SkinItForever
+
+Core\Constants.lua
+Core\Locale.lua
+Core\Compat.lua
+Core\Init.lua
+Core\Events.lua
+Core\Commands.lua
+
+Database\CategoryDefinitions.lua
+
+Mail\CategoryResolver.lua
+Mail\BagScanner.lua
+Mail\MailLogic.lua
+
+UI\UIHelpers.lua
+UI\CategoryButtons.lua
+UI\NeverMailClick.lua
+UI\SettingsPanel.lua
+UI\HelpPanel.lua
+UI\Skin.lua
+UI\StylePanel.lua
+UI\OptionsCategory.lua
+UI\MailUI.lua
