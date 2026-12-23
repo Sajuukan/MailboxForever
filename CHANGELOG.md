@@ -1,5 +1,10 @@
 # Mailbox Forever Changelog
 
+## 3.2.11-beta-1
+
+- The Style page checkbox now reads "Use this skin in all Profession Toolkit
+  addons" (was "all Forever addons"). Your setting is unchanged.
+
 ## 3.2.10
 
 - Skins now come from **Skin-it Forever** (folder `SkinItForever`), the
