@@ -2,7 +2,7 @@
 ## Title: Mailbox Forever
 ## Notes: Sorts your bag materials into categories and mails them to the right profession character in one click.
 ## Author: Sajuukan
-## Version: 3.2.11-beta-1
+## Version: 3.2.11
 ## X-Curse-Project-ID: 1840029
 ## IconTexture: Interface\AddOns\MailboxForever\Media\Icon
 ## X-Category: Mail

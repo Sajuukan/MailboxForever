@@ -15,7 +15,7 @@ local MF = MailboxForever
 -- Version Information
 -- ============================================================================
 
-MF.VERSION = "3.2.11-beta-1"
+MF.VERSION = "3.2.11"
 
 MF.INTERFACE_VERSION = 16001
 
