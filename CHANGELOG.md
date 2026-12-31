@@ -1,5 +1,10 @@
 # Mailbox Forever Changelog
 
+## 3.2.12-beta-1
+
+- Report a problem: a button at the top right of the Help page (and
+  /mf report) shows the GitHub Issues address, selected and ready to copy.
+
 ## 3.2.11
 
 - The Style page checkbox now reads "Use this skin in all Profession Toolkit

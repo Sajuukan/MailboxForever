@@ -46,6 +46,7 @@ local HELP_LINES = {
     { "/mf clearoverrides",                        "Remove all overrides" },
     { "/mf debug",                                 "Toggle debug mode" },
     { "/mf resetcache",                            "Clear category cache" },
+    { "/mf report",                                "Show the address for reporting a problem" },
 
 }
 
@@ -610,6 +611,14 @@ local function HandleSlashCommand(msg)
         return
 
     end
+
+	if msg == "report" then
+
+		MF:ShowReportProblem()
+
+		return
+
+	end
 
 	if msg == "unknown" then
 
