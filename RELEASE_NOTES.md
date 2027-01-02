@@ -1,1 +1,1 @@
-The Style page checkbox now reads "Use this skin in all Profession Toolkit addons" (it said "all Forever addons"). Your setting is unchanged.
+- **Report a problem:** a button on the Help page (or /mf report) shows the address to report bugs and ideas, selected and ready to copy.
